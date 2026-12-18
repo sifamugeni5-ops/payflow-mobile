@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Payflow",
+    "slug": "payflow-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F5F7F4"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
